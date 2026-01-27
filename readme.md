@@ -1,6 +1,6 @@
 Linux Commands:
 
-ls - List directory contents (use ls -la for detailed view including hidden files)
+ls - List directory contents (use ls -la for detailed view including hidden files | e.g., ls directory_name)
 cd - Change directory (e.g., cd /home/user/documents)
 pwd - Print working directory (shows your current location)
 mkdir - Make directory (e.g., mkdir new_folder)
