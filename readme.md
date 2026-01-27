@@ -7,7 +7,7 @@ mkdir - Make directory and has options such as -p(creates parent directories) -m
 rm - Remove files or directories (use rm -rf for directories | rm -i prompts a confirmation before deletion)
 cp - Copy files or directories (e.g., cp file.txt backup.txt | cp -r used to copy directories and their contents)
 mv - Move or rename files (e.g., mv old.txt new.txt  | mv -f to overwrite existing destination files without asking for confirmation)
-grep - Search for patterns in files (e.g., grep "error" logfile.txt)
+grep - Search for patterns in files (e.g., grep "error" logfile.txt | ls -l | grep "filename" used to filter output through piping)
 chmod - Change file permissions (e.g., chmod 755 script.sh)
 sudo - Execute command with superuser privileges
 
