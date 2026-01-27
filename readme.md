@@ -13,7 +13,7 @@ sudo - Execute command with superuser privileges (e.g., sudo -l lists the comman
 
 Git Commands:
 
-git clone - Clone a repository (e.g., git clone https://github.com/user/repo.git)
+git clone - Create a local copy(clone) of an existing git repository (e.g., git clone https://github.com/user/repo.git)
 git status - Show the working tree status and pending changes
 git add - Stage changes for commit (e.g., git add . for all changes)
 git commit - Record changes to the repository (e.g., git commit -m "message")
