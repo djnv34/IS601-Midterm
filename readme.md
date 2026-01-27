@@ -8,7 +8,7 @@ rm - Remove files or directories (use rm -rf for directories | rm -i prompts a c
 cp - Copy files or directories (e.g., cp file.txt backup.txt | cp -r used to copy directories and their contents)
 mv - Move or rename files (e.g., mv old.txt new.txt  | mv -f to overwrite existing destination files without asking for confirmation)
 grep - Search for patterns in files (e.g., grep "error" logfile.txt | ls -l | grep "filename" used to filter output through piping)
-chmod - Change file permissions (e.g., chmod 755 script.sh)
+chmod - Change file permissions (e.g., chmod 755 script.sh  |  4-r Read 2-w Write 1-X Execute)
 sudo - Execute command with superuser privileges
 
 Git Commands:
