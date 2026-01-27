@@ -14,7 +14,7 @@ sudo - Execute command with superuser privileges (e.g., sudo -l lists the comman
 Git Commands:
 
 git clone - Create a local copy(clone) of an existing git repository (e.g., git clone https://github.com/user/repo.git)
-git status - Show the working tree status and pending changes
+git status - Show the working tree status, staged changes and unstaged changes
 git add - Stage changes for commit (e.g., git add . for all changes)
 git commit - Record changes to the repository (e.g., git commit -m "message")
 git push - Upload local commits to remote repository (e.g., git push origin main)
