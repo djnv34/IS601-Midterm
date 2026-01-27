@@ -1,0 +1,20 @@
+Linux Commands:
+
+ls - List directory contents (use ls -la for detailed view including hidden files)
+cd - Change directory (e.g., cd /home/user/documents)
+pwd - Print working directory (shows your current location)
+mkdir - Make directory (e.g., mkdir new_folder)
+rm - Remove files or directories (use rm -rf for directories, but carefully!)
+cp - Copy files or directories (e.g., cp file.txt backup.txt)
+mv - Move or rename files (e.g., mv old.txt new.txt)
+grep - Search for patterns in files (e.g., grep "error" logfile.txt)
+chmod - Change file permissions (e.g., chmod 755 script.sh)
+sudo - Execute command with superuser privileges
+
+Git Commands:
+
+git clone - Clone a repository (e.g., git clone https://github.com/user/repo.git)
+git status - Show the working tree status and pending changes
+git add - Stage changes for commit (e.g., git add . for all changes)
+git commit - Record changes to the repository (e.g., git commit -m "message")
+git push - Upload local commits to remote repository (e.g., git push origin main)
