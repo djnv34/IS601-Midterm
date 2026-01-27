@@ -17,4 +17,4 @@ git clone - Create a local copy(clone) of an existing git repository (e.g., git 
 git status - Show the working tree status, staged changes and unstaged changes
 git add - Stage changes for commit (e.g., git add . for all changes | git add -A stage all changes in the entire repo even deletions)
 git commit - Record changes to the repository (e.g., git commit -m "message" | "-m" allows you to provide the commit message inline without opening a text editor)
-git push - Upload local commits to remote repository (e.g., git push origin main)
+git push - Upload local commits to remote repository (e.g., git push origin main | git push --force overwriting changes in the remote repository)
