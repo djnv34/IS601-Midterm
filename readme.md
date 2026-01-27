@@ -4,7 +4,7 @@ ls - List directory contents (use ls -la for detailed view including hidden file
 cd - Change directory (e.g., cd /home/user/documents   |   cd ~   change the pwd to the current user's home directory)
 pwd - Print working directory (shows your current location using an absolute path)
 mkdir - Make directory and has options such as -p(creates parent directories) -m(set file permissions) and -v (e.g., mkdir new_folder)
-rm - Remove files or directories (use rm -rf for directories, but carefully!)
+rm - Remove files or directories (use rm -rf for directories | rm -i prompts a confirmation before deletion)
 cp - Copy files or directories (e.g., cp file.txt backup.txt)
 mv - Move or rename files (e.g., mv old.txt new.txt)
 grep - Search for patterns in files (e.g., grep "error" logfile.txt)
