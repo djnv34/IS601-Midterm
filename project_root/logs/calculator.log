@@ -1,0 +1,9 @@
+2026-03-10 22:09:01 | INFO     | calculator | Calculator initialized.
+2026-03-10 22:09:26 | INFO     | calculator | Calculation: add(5.0, 3.0) = 8.0
+2026-03-10 22:09:26 | DEBUG    | calculator | Performed: [2026-03-10 22:09:26] add(5.0, 3.0) = 8.0
+2026-03-10 22:09:57 | INFO     | calculator | Calculation: divide(5.0, 2.0) = 2.5
+2026-03-10 22:09:57 | DEBUG    | calculator | Performed: [2026-03-10 22:09:57] divide(5.0, 2.0) = 2.5
+2026-03-10 22:10:13 | INFO     | calculator | Calculation: root(16.0, 4.0) = 2.0
+2026-03-10 22:10:13 | DEBUG    | calculator | Performed: [2026-03-10 22:10:13] root(16.0, 4.0) = 2.0
+2026-03-10 22:10:22 | INFO     | calculator | Calculation: power(2.0, 4.0) = 16.0
+2026-03-10 22:10:22 | DEBUG    | calculator | Performed: [2026-03-10 22:10:22] power(2.0, 4.0) = 16.0
